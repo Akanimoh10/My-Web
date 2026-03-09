@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <link rel="stylesheet" href="index.css">
+    <title>Services | DAK.WEBDEV</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2 class="logo">DAK.WEBDEV</h2>
+            <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <section class="services-page">
+        <h1>My Services</h1>
+        <div class="service-container">
+            <div class="services-box">
+                <i class="fa-solid fa-laptop-code fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Website Design</h3>
+                <p>Modern and responsive websites for businesses and individuals.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-file-lines fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Landing Pages</h3>
+                <p>High-converting pages for products and services.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-wrench fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Website Maintenance</h3>
+                <p>I maintain and update websites to keep them running smoothly.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-mobile-screen-button fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Responsive Design</h3>
+                <p>Websites that look perfect on any device, desktop or mobile.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-paintbrush fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>UI/UX Design</h3>
+                <p>Intuitive and user-friendly interfaces for better user experience.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-bolt fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Website Optimization</h3>
+                <p>Faster loading, SEO-friendly, and high-performing websites.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-cart-shopping fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>E-Commerce Development</h3>
+                <p>Online stores with secure payment systems and easy management.</p>
+            </div>
+
+            <div class="services-box">
+                <i class="fa-solid fa-envelope fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>Contact & Forms</h3>
+                <p>Custom contact forms and newsletter integrations for your website.</p>
+            </div>
+
+            <div class="service-box"s>
+                <i class="fa-solid fa-search fa-4x" style="color:#38bdf8; margin-bottom: 20px;"></i>
+                <h3>SEO Optimization</h3>
+                <p>Improve your website’s search engine ranking to reach more customers.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const nav = document.querySelector(".nav-links");
+        const currentPage = window.location.pathname.split("/").pop();
+        const navLinks = document.querySelectorAll(".nav-links a");
+        navLinks.forEach(link => {
+         if(link.getAttribute("href") === currentPage){
+            link.style.color = "#38bdf8";
+            link.style.fontWeight = "bold";
+            }
+        });
+        toggle.addEventListener("click", () => {
+        nav.classList.toggle("active");
+        });
+    </script>
+</body>
+</html>
